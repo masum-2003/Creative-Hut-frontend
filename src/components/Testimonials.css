@@ -1,0 +1,15 @@
+.custom-swiper-pagination {
+  position: static !important;
+  margin-top: 1rem;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet {
+  background-color: #4b5563; 
+  opacity: 0.4;
+  transition: all 0.3s ease;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #1d4ed8; 
+  opacity: 1;
+}
